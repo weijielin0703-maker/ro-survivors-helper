@@ -1,11 +1,13 @@
 {
   "manifest_version": 3,
   "name": "RO Survivors 輔助器",
-  "version": "10.54",
+  "version": "10.55",
   "description": "RO Survivors 掛機輔助 HANS 私服版（by WJ）。不需要 Tampermonkey。",
   "content_scripts": [
     {
       "matches": [
+        "https://ycwin168.com/*",
+        "https://www.ycwin168.com/*",
         "https://ro.hans-webgametw.com/*"
       ],
       "js": [
