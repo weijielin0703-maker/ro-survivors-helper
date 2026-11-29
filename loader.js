@@ -52,7 +52,7 @@
       var d = document.createElement('div');
       d.id = 'rh-lock';
       d.style.cssText = 'position:fixed;top:12px;right:12px;z-index:2147483647;background:#1a1a2e;color:#fff;padding:12px 14px;border-radius:6px;font:14px sans-serif;box-shadow:0 2px 12px rgba(0,0,0,.5);width:240px;';
-      d.innerHTML = '<b>RO Survivors 輔助器 v' + VER + '</b> <small style="color:#f3d9e2">by WJ</small>' +
+      d.innerHTML = '<b>RO倖存者輔助器 傑瑞版 V' + (parseInt(VER, 10) - 10) + '.' + (VER.split('.')[1] || '0') + '</b>' <small style="color:#f3d9e2">by WJ</small>' +
         '<div style="margin:6px 0;font-size:13px;color:#ccc;">' + (msg || '請輸入密碼才能使用') + '</div>' +
         '<input id="rh-lock-in" type="password" style="width:100%;box-sizing:border-box;padding:4px;font-size:14px;" autocomplete="off">' +
         '<button id="rh-lock-go" style="margin-top:6px;width:100%;padding:5px;background:#f3d9e2;border:0;cursor:pointer;font-size:14px;">解鎖</button>';
