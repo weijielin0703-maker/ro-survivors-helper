@@ -42,9 +42,9 @@ async function main() {
   fs.writeFileSync(ext + '/helper.js', loader.replace('__EXT__', 'true'));
   fs.writeFileSync(ext + '/manifest.json', JSON.stringify({
     manifest_version: 3,
-    name: 'RO Survivors 輔助器',
+    name: 'RO倖存者輔助器 傑瑞版',
     version: version,
-    description: 'RO Survivors 掛機輔助 HANS 私服版（by WJ）。不需要 Tampermonkey。',
+    description: 'RO倖存者 傑瑞版 JERRY 掛機輔助器（by WJ）。不需要 Tampermonkey。',
     content_scripts: [{ matches: ['https://ycwin168.com/*', 'https://www.ycwin168.com/*', 'https://ro.hans-webgametw.com/*'], js: ['helper.js'], run_at: 'document_start', world: 'MAIN', all_frames: false }]
   }, null, 2));
   require('child_process').execSync('rm -f ro-helper-extension.zip && cd extension && zip -q -r ../ro-helper-extension.zip manifest.json helper.js', { cwd: __dirname });

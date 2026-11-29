@@ -1,6 +1,8 @@
-# RO Survivors 輔助器 by WJ
+# RO倖存者輔助器 傑瑞版 by WJ
 
-HANS／傑瑞版私服（[ycwin168.com](https://ycwin168.com/)，舊網址 ro.hans-webgametw.com 也支援）的 Tampermonkey 掛機輔助腳本（9.0 起）。
+RO倖存者 傑瑞版 JERRY（[ycwin168.com](https://ycwin168.com/)）的掛機輔助器，**傑瑞版 V1.0** 起算（程式版本號 11.0；V1.x ＝ 11.x）。舊 HANS 網址 ro.hans-webgametw.com 也能用。
+
+傑瑞官方已公告允許使用輔助器與腳本；本輔助器只操作畫面，不修改傷害、金錢資源或任何遊戲數據。
 官服 ro-survivors.com 版停在 8.2，保留在 commit [`0b1012a`](https://github.com/weijielin0703-maker/ro-survivors-helper/tree/0b1012a)。
 
 **僅限作者 WJ 與朋友使用**：程式內容已加密，第一次使用要輸入密碼（向 WJ 索取）。

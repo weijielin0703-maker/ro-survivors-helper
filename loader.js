@@ -1,4 +1,4 @@
-// RO Survivors 輔助器 by WJ —— 程式內容已加密，第一次使用要輸入密碼（只限作者與朋友使用）。
+// RO倖存者輔助器 傑瑞版 by WJ —— 程式內容已加密，第一次使用要輸入密碼（只限作者與朋友使用）。
 (function () {
   'use strict';
   var VER = '__VERSION__', ITER = __ITER__;
