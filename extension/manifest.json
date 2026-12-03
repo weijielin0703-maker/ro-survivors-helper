@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "RO倖存者輔助器 傑瑞版",
-  "version": "11.7",
+  "version": "11.8",
   "description": "RO倖存者 傑瑞版 JERRY 掛機輔助器（by WJ）。不需要 Tampermonkey。",
   "content_scripts": [
     {
